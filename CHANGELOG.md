@@ -12,7 +12,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Wireless monitoring via Bluetooth or Wi-Fi
 - Improved noise filtering for more accurate step detection
 
-## [1.0.0] - 2026-07-03
+## [1.0.0] 
 
 ### Added
 - Initial working prototype: `FootstepGenerator.ino`
